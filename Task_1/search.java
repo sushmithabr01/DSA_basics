@@ -1,3 +1,4 @@
+package Task_1;
 public class search {
     public static void main(String[] args) {
         int arr[] = {10,30,40,50,20};

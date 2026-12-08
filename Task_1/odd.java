@@ -1,3 +1,4 @@
+package Task_1;
 public class odd {
     public static void main(String[] args) {
         int arr[] = {2,1,5,4,8,7};

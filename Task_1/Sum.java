@@ -1,3 +1,4 @@
+package Task_1;
 public class Sum {
     public static void main(String[] args) {
         int arr[] = {10,20,30,40,50};
